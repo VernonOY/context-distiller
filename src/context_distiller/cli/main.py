@@ -73,9 +73,7 @@ def add(kb: Path, data_dir: Path | None) -> None:
     """Ingest all documents from the knowledge base directory."""
     distiller = Distiller(knowledge_dir=kb, data_dir=data_dir)
     stats = distiller.ingest()
-    console.print(
-        f"[green]Ingested[/] {stats['documents']} documents → {stats['chunks']} chunks"
-    )
+    console.print(f"[green]Ingested[/] {stats['documents']} documents → {stats['chunks']} chunks")
 
 
 @cli.command()

@@ -7,7 +7,6 @@ from pathlib import Path
 import pytest
 
 from context_distiller.core.distiller import Distiller
-from context_distiller.core.models import Category
 
 
 @pytest.fixture

@@ -47,6 +47,5 @@ class HybridRetriever:
         sorted_ids = sorted(rrf_scores, key=lambda cid: rrf_scores[cid], reverse=True)
 
         return [
-            SearchResult(chunk=chunk_map[cid], score=rrf_scores[cid])
-            for cid in sorted_ids[:limit]
+            SearchResult(chunk=chunk_map[cid], score=rrf_scores[cid]) for cid in sorted_ids[:limit]
         ]
