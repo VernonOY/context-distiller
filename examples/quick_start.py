@@ -21,7 +21,7 @@ def main() -> None:
 
     # Query for context
     context = distiller.get_context(
-        task="帮我实现一个量价背离因子，用过去20日数据",
+        task="帮我实现一个量价背离因子, 用过去20日数据",
         token_budget=4000,
     )
     print("\n--- Retrieved Context ---")
