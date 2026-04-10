@@ -60,6 +60,10 @@ python_version = "3.11"
 strict = true
 exclude = ["tests/cases/"]
 
+[[tool.mypy.overrides]]
+module = ["tiktoken", "tiktoken.*", "chromadb", "chromadb.*"]
+ignore_missing_imports = true
+
 [tool.pytest.ini_options]
 testpaths = ["tests/unit", "tests/e2e"]
 addopts = "-ra --strict-markers"
